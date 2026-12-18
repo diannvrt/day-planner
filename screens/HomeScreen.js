@@ -35,7 +35,7 @@ export default function HomeScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 1, backgroundColor: '#121212' },
+  container: { flex: 1, padding: 16, backgroundColor: '#121212' },
   button: { backgroundColor: '#007BFF', padding: 12, borderRadius: 6, marginBottom: 8, alignItems: 'center' },
   buttonText: { color: '#fff', fontWeight: 'bold' },
   item: { padding: 16, borderBottomWidth: 1, borderBottomColor: '#333', backgroundColor: '#1E1E1E' },
